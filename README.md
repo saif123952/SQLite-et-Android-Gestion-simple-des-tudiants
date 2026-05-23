@@ -21,8 +21,7 @@ L'interface a été conçue avec une palette de couleurs personnalisée :
 - **Secondaire** : Safran (`#F9A825`) pour la recherche.
 - **Alerte** : Rouge pour les suppressions.
 
-![Démonstration de l'application](screenshot.png)
-*(Note : Remplacer 'screenshot.png' par une capture d'écran réelle de l'émulateur)*
+
 
 ## 📦 Installation
 1. Cloner le repository.
